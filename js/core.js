@@ -10,8 +10,8 @@
   // 預設參數（長度單位為 px，S 為 px→物理世界的比例）
   const DEFAULTS = {
     S: 0.01,
-    containerW: 850,
-    deadlineH: 1350,
+    containerW: 1300,
+    deadlineH: 1300,
     headroom: 520,
     gravity: 1800,
     friction: 0.5,
@@ -35,8 +35,8 @@
     shakeMin: 10,
     shakeRegen: 30,
     shakeCooldown: 0.05,
-    shakeSide: 1.5,
-    shakeVy: 3.2,
+    shakeSide: 1.8,
+    shakeVy: 3.6,
     shakeSpin: 1.2,
     tweenSec: 0.28,
     canonical: true,
